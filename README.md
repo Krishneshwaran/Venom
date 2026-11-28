@@ -84,10 +84,3 @@ python diy_help/real_time/camera_helper.py
   - `api/`: API documentation
   - `user_guide/`: User guides
 
-## Getting Started
-
-[Add setup instructions here]
-
-## Usage
-
-[Add usage instructions here]
